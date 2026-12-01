@@ -54,3 +54,12 @@ Thumbs.db
 .cache/
 .local/
 .env
+
+# Capacitor / Android build outputs
+android/app/build/
+android/.gradle/
+android/app/src/main/assets/public/
+android/local.properties
+artifacts/gem-guide/android/app/build/
+artifacts/gem-guide/android/.gradle/
+artifacts/gem-guide/android/local.properties
